@@ -1,0 +1,88 @@
+.navbar {
+    letter-spacing: 5px;
+    padding: 0px 7px;
+}
+.img-1 {
+    width: 100%;
+}
+#BAND {
+    background-color: white;
+}
+h3 {
+    letter-spacing: 10px;
+}
+.text-1 {
+    color: grey;
+    line-height: 30px;
+    font-size: 14px;
+    padding: 0px 165px;
+}
+.text-2 {
+    color: dimgray;
+    font-size: 17px;
+    text-align: center;
+}
+.text-3 {
+    color: grey;
+    font-size: 15px;
+}
+.img-2 {
+    height: 200px;
+}
+#TOUR {
+    background-color: rgb(39, 39, 39);
+}
+.text-4 {
+    color: grey;
+    font-size: 14.5px;
+}
+.list-group {
+    margin: 0px 170px;
+    font-size: 16px;
+    color: gray;
+    text-align: left;
+}
+.modal-header {
+    background-color: black;
+    color: white;
+    letter-spacing: 10px;
+}
+.close {
+    font-size: 40px;
+    color: white;
+}
+.modal-body {
+    color: grey;
+    text-align: left;
+    font-size: 15px;
+    padding: 20px 50px;
+}
+.btn {
+    background-color: black;
+    color: white;
+}
+.CONTACT {
+    background-color: white;
+}
+.btn-2 {
+    margin-left: 90%;
+}
+.tab-1 {
+    color: grey;
+    margin-left: 10%;
+    margin-right: 10%;
+    font-size: 16px;
+}
+.bg-1 {
+    background-image: url(https://png.pngtree.com/background/20250125/original/pngtree-aerial-view-of-the-street-intersection-with-cars-driving-down-the-picture-image_15509667.jpg);
+    background-size: cover;
+    height: 100%;
+}
+.bg-2 {
+    background-color: rgb(37, 37, 37);
+    color: white;
+}
+.logo-1 {
+    color: white;
+    font-size: 18px;
+}
